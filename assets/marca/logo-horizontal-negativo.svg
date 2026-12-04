@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 759 128" width="759" height="128" role="img" aria-labelledby="rg-logo-neg-t rg-logo-neg-d">
+  <title id="rg-logo-neg-t">Regard Games</title>
+  <desc id="rg-logo-neg-d">Logotipo horizontal da Regard Games para fundo escuro: símbolo violeta e o nome em branco e lilás.</desc>
+  <g transform="scale(0.25)">
+    <rect width="512" height="512" rx="116" fill="#5B3FD6"/>
+    <circle cx="366" cy="146" r="13" fill="#FFFFFF" fill-opacity=".38"/>
+    <circle cx="366" cy="256" r="13" fill="#FFFFFF" fill-opacity=".38"/>
+    <circle cx="256" cy="366" r="13" fill="#FFFFFF" fill-opacity=".38"/>
+    <path d="M146 366V146H256A55.0 55.0 0 0 1 256 256H146M256 256L366 366" fill="none" stroke="#FFFFFF" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="146" cy="366" r="27" fill="#FFFFFF"/>
+    <circle cx="146" cy="146" r="27" fill="#FFFFFF"/>
+    <circle cx="256" cy="146" r="27" fill="#FFFFFF"/>
+    <circle cx="256" cy="256" r="27" fill="#FFFFFF"/>
+    <circle cx="146" cy="256" r="27" fill="#FFFFFF"/>
+    <circle cx="366" cy="366" r="33" fill="#FFC233"/>
+  </g>
+  <g transform="translate(158 -4)">
+    <path d="M5.5 95V41H21.5A14.5 14.5 0 0 1 21.5 70.0H5.5M21.5 70.0L38.5 95 M55.5 78H89.5A17 17 0 1 0 85.13 89.38 M142.5 78A17 17 0 1 0 108.5 78A17 17 0 1 0 142.5 78M142.5 61V102A17 15 0 0 1 109.5 108 M195.5 78A17 17 0 1 0 161.5 78A17 17 0 1 0 195.5 78M195.5 61V95 M214.5 95V61M214.5 80A17 17 0 0 1 231.5 61 M282.5 78A17 17 0 1 0 248.5 78A17 17 0 1 0 282.5 78M282.5 41V95" stroke="#FFFFFF" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M362.88 50.97A26.5 26.5 0 1 0 368.5 68.0H348.0 M424.5 78A17 17 0 1 0 390.5 78A17 17 0 1 0 424.5 78M424.5 61V95 M443.5 95V61M443.5 72.5A11.5 11.5 0 0 1 466.5 72.5V95M466.5 72.5A11.5 11.5 0 0 1 489.5 72.5V95 M508.5 78H542.5A17 17 0 1 0 538.13 89.38 M585.5 66C581.5 60 563.5 59 562.5 69C561.5 77.0 585.5 76.0 585.5 86C585.5 98 563.5 97 560.5 90" stroke="#B9A8FF" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
