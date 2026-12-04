@@ -1,0 +1,24 @@
+# Regard Games
+# Reservamos o direito de mineração de textos e dados e de uso do conteúdo
+# para treinamento de IA (Diretiva (UE) 2019/790, art. 4º, nº 3).
+# Veja https://regardgames.com/aviso-legal/#mineracao
+# Robôs de busca (inclusive buscas com IA) continuam liberados; os robôs
+# de treinamento listados abaixo estão bloqueados.
+
+User-agent: GPTBot
+User-agent: CCBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: Meta-ExternalAgent
+User-agent: cohere-ai
+User-agent: Diffbot
+User-agent: Timpibot
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://regardgames.com/sitemap.xml

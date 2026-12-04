@@ -1,0 +1,24 @@
+  <a class="skip" href="#conteudo">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="{{home}}">
+        <picture>
+          <source srcset="{{root}}assets/marca/logo-horizontal-negativo.svg" media="(prefers-color-scheme: dark)">
+          <img src="{{root}}assets/marca/logo-horizontal.svg" width="759" height="128" alt="Regard Games">
+        </picture>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="{{produtos}}">Products</a>
+        <a href="{{valores}}">Values</a>
+        <a href="{{contato}}"{{cur_contato}}>Contact</a>
+      </nav>
+      <details class="lang-menu">
+        <summary><span class="sr-only">Language:</span> EN <span aria-hidden="true">▾</span></summary>
+        <ul>
+          <li><a href="{{pt}}" lang="pt-BR" hreflang="pt-BR"{{cur_pt}}><span class="dot" aria-hidden="true">●</span>Português</a></li>
+          <li><a href="{{en}}" lang="en" hreflang="en"{{cur_en}}><span class="dot" aria-hidden="true">●</span>English</a></li>
+          <li><a href="{{es}}" lang="es" hreflang="es"{{cur_es}}><span class="dot" aria-hidden="true">●</span>Español</a></li>
+        </ul>
+      </details>
+    </div>
+  </header>

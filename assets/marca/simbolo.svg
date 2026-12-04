@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="rg-simbolo-t rg-simbolo-d">
+  <title id="rg-simbolo-t">Regard Games</title>
+  <desc id="rg-simbolo-d">Símbolo da Regard Games: a letra R traçada ligando pontos de uma grade 3 por 3, com o último ponto em amarelo, sobre um quadrado de cantos arredondados violeta.</desc>
+  <rect width="512" height="512" rx="116" fill="#5B3FD6"/>
+  <g>
+    <circle cx="366" cy="146" r="13" fill="#FFFFFF" fill-opacity=".38"/>
+    <circle cx="366" cy="256" r="13" fill="#FFFFFF" fill-opacity=".38"/>
+    <circle cx="256" cy="366" r="13" fill="#FFFFFF" fill-opacity=".38"/>
+    <path d="M146 366V146H256A55.0 55.0 0 0 1 256 256H146M256 256L366 366" fill="none" stroke="#FFFFFF" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="146" cy="366" r="27" fill="#FFFFFF"/>
+    <circle cx="146" cy="146" r="27" fill="#FFFFFF"/>
+    <circle cx="256" cy="146" r="27" fill="#FFFFFF"/>
+    <circle cx="256" cy="256" r="27" fill="#FFFFFF"/>
+    <circle cx="146" cy="256" r="27" fill="#FFFFFF"/>
+    <circle cx="366" cy="366" r="33" fill="#FFC233"/>
+  </g>
+</svg>
